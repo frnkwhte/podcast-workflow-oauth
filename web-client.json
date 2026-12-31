@@ -1,0 +1,16 @@
+{
+  "client_id": "https://frnkwhte.github.io/podcast-workflow-oauth/web-client.json",
+  "client_name": "Podcast-Workflow",
+  "application_type": "web",
+  "redirect_uris": [
+    "https://frnkwhte.github.io/podcast-workflow-oauth/callback.html"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
